@@ -1,0 +1,7 @@
+{
+  "name": "vertice",
+  "owner": { "name": "Vértice Holding Group" },
+  "plugins": [
+    { "name": "vertice-skills", "source": "./plugin", "description": "Skills del equipo de Vértice: motion, ub-mode y security-audit" }
+  ]
+}

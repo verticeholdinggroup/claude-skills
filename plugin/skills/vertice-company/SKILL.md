@@ -46,7 +46,7 @@ Seis accionistas, capital inicial declarado $1.200.000 COP ($200.000 c/u, 1/6 �
 |---|---|
 | Daniel Felipe Montenegro Gutiérrez | Representación legal / dirección tecnológica |
 | David Leonardo Valbuena Alzate | Ingeniería y desarrollo |
-| Diego Alejandro Ramírez Rodríguez | Ingeniería e infraestructura |
+| Daniel Niño | Ingeniería e infraestructura |
 | Jhojan Santiago Méndez Gómez | Operaciones, calidad y gestión de procesos |
 | Valentina Gutiérrez Baena | Gestión financiera y administrativa |
 | Marianna Figueroa Rodríguez | Experiencia de usuario, formación y comunicación |

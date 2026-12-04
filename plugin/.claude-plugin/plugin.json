@@ -1,5 +1,5 @@
 {
   "name": "vertice-skills",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Skills del equipo de Vértice (marca, datos corporativos, Motion Design, Motion Graphics, ub-mode y security-audit) más hooks que cargan las skills según la tarea y fijan Sonnet en los subagentes"
 }
